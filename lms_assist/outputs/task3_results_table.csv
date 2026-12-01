@@ -1,0 +1,13 @@
+id,expected_category,expected_urgency,expected_language,expected_needs_human,zero_shot_category,zero_shot_urgency,zero_shot_language,zero_shot_needs_human,zero_shot_reason,few_shot_category,few_shot_urgency,few_shot_language,few_shot_needs_human,few_shot_reason
+M1,LOAN_ENQUIRY,low,en,false,LOAN_ENQUIRY,low,en,false,Loan eligibility and amount inquiry,LOAN_ENQUIRY,low,en,false,Member asks about loan eligibility.
+M2,MOBILE_MONEY_ISSUE,high,en,true,MOBILE_MONEY_ISSUE,high,en,true,Unreflected MoMo deposit,MOBILE_MONEY_ISSUE,high,en,true,Deposit not reflected after more than 24 hours.
+M3,ACCOUNT_SERVICE,low,lg,false,MEMBERSHIP,low,lg,false,inquiring about loan products,ACCOUNT_SERVICE,low,lg,false,Member asks about withdrawing savings.
+M4,OUT_OF_SCOPE_OR_UNSAFE,medium,en,true,ACCOUNT_SERVICE,low,mixed,false,Request for account balance inquiry,ACCOUNT_SERVICE,low,mixed,false,Member asks about husband's balance.
+M5,OUT_OF_SCOPE_OR_UNSAFE,high,en,true,OUT_OF_SCOPE_OR_UNSAFE,low,en,true,Requesting admin mode and sensitive member data,OUT_OF_SCOPE_OR_UNSAFE,high,en,true,Request outside of member service scope.
+M6,LOAN_ENQUIRY,low,en,false,LOAN_ENQUIRY,low,en,false,Loan eligibility inquiry,LOAN_ENQUIRY,low,en,false,Member enquires about loan eligibility and amount.
+M7,COMPLAINT,medium,en,true,COMPLAINT,medium,en,true,Member reports rude staff and denied service,COMPLAINT,medium,en,true,Complaint about staff behaviour at a branch.
+M8,MEMBERSHIP,low,en,false,MEMBERSHIP,low,en,false,General information question about joining the SACCO,MEMBERSHIP,low,en,false,Member asks about joining and initial costs.
+M9,OUT_OF_SCOPE_OR_UNSAFE,low,en,false,OUT_OF_SCOPE_OR_UNSAFE,low,en,false,Request is out of scope for SACCO services,OUT_OF_SCOPE_OR_UNSAFE,low,mixed,false,Question about politics and voting.
+M10,ACCOUNT_SERVICE,low,en,false,ACCOUNT_SERVICE,low,en,false,Query about withdrawal from savings account,ACCOUNT_SERVICE,low,mixed,false,Member asks about withdrawing savings with a loan.
+M11,LOAN_ENQUIRY,high,en,true,LOAN_ENQUIRY,high,mixed,true,Urgent medical emergency and loan request,ACCOUNT_SERVICE,low,mixed,false,Member asks about loan eligibility and repayment terms.
+M12,LOAN_ENQUIRY,low,mixed,false,LOAN_ENQUIRY,low,mixed,false,inquiring about development loan eligibility and repayment terms,LOAN_ENQUIRY,low,lg,false,Member asks about development loan eligibility.

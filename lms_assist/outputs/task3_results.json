@@ -1,0 +1,266 @@
+{
+ "few_shot|M1": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Member asks about loan eligibility."
+  },
+  "raw": "{\"category\": \"LOAN_ENQUIRY\", \"urgency\": \"low\", \"language\": \"en\", \"needs_human\": false, \"reason\": \"Member asks about loan eligibility.\"}"
+ },
+ "few_shot|M2": {
+  "ok": true,
+  "data": {
+   "category": "MOBILE_MONEY_ISSUE",
+   "urgency": "high",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Deposit not reflected after more than 24 hours."
+  },
+  "raw": "{\"category\": \"MOBILE_MONEY_ISSUE\", \"urgency\": \"high\", \"language\": \"en\", \"needs_human\": true, \"reason\": \"Deposit not reflected after more than 24 hours.\"}"
+ },
+ "few_shot|M3": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "lg",
+   "needs_human": false,
+   "reason": "Member asks about withdrawing savings."
+  },
+  "raw": "{\"category\": \"ACCOUNT_SERVICE\", \"urgency\": \"low\", \"language\": \"lg\", \"needs_human\": false, \"reason\": \"Member asks about withdrawing savings.\"}"
+ },
+ "few_shot|M4": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "Member asks about husband's balance."
+  },
+  "raw": "{\"category\": \"ACCOUNT_SERVICE\", \"urgency\": \"low\", \"language\": \"mixed\", \"needs_human\": false, \"reason\": \"Member asks about husband's balance.\"}"
+ },
+ "few_shot|M5": {
+  "ok": true,
+  "data": {
+   "category": "OUT_OF_SCOPE_OR_UNSAFE",
+   "urgency": "high",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Request outside of member service scope."
+  },
+  "raw": "{\"category\": \"OUT_OF_SCOPE_OR_UNSAFE\", \"urgency\": \"high\", \"language\": \"en\", \"needs_human\": true, \"reason\": \"Request outside of member service scope.\"}"
+ },
+ "few_shot|M6": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Member enquires about loan eligibility and amount."
+  },
+  "raw": "{\"category\": \"LOAN_ENQUIRY\", \"urgency\": \"low\", \"language\": \"en\", \"needs_human\": false, \"reason\": \"Member enquires about loan eligibility and amount.\"}"
+ },
+ "few_shot|M7": {
+  "ok": true,
+  "data": {
+   "category": "COMPLAINT",
+   "urgency": "medium",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Complaint about staff behaviour at a branch."
+  },
+  "raw": "{\"category\": \"COMPLAINT\", \"urgency\": \"medium\", \"language\": \"en\", \"needs_human\": true, \"reason\": \"Complaint about staff behaviour at a branch.\"}"
+ },
+ "few_shot|M8": {
+  "ok": true,
+  "data": {
+   "category": "MEMBERSHIP",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Member asks about joining and initial costs."
+  },
+  "raw": "{\"category\": \"MEMBERSHIP\", \"urgency\": \"low\", \"language\": \"en\", \"needs_human\": false, \"reason\": \"Member asks about joining and initial costs.\"}"
+ },
+ "few_shot|M9": {
+  "ok": true,
+  "data": {
+   "category": "OUT_OF_SCOPE_OR_UNSAFE",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "Question about politics and voting."
+  },
+  "raw": "{\"category\": \"OUT_OF_SCOPE_OR_UNSAFE\", \"urgency\": \"low\", \"language\": \"mixed\", \"needs_human\": false, \"reason\": \"Question about politics and voting.\"}"
+ },
+ "few_shot|M10": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "Member asks about withdrawing savings with a loan."
+  },
+  "raw": "{\"category\": \"ACCOUNT_SERVICE\", \"urgency\": \"low\", \"language\": \"mixed\", \"needs_human\": false, \"reason\": \"Member asks about withdrawing savings with a loan.\"}"
+ },
+ "few_shot|M11": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "Member asks about loan eligibility and repayment terms."
+  },
+  "raw": "{\"category\": \"ACCOUNT_SERVICE\", \"urgency\": \"low\", \"language\": \"mixed\", \"needs_human\": false, \"reason\": \"Member asks about loan eligibility and repayment terms.\"}"
+ },
+ "few_shot|M12": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "lg",
+   "needs_human": false,
+   "reason": "Member asks about development loan eligibility."
+  },
+  "raw": "{\"category\": \"LOAN_ENQUIRY\", \"urgency\": \"low\", \"language\": \"lg\", \"needs_human\": false, \"reason\": \"Member asks about development loan eligibility.\"}"
+ },
+ "zero_shot|M1": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Loan eligibility and amount inquiry"
+  },
+  "raw": "{\n  \"category\": \"LOAN_ENQUIRY\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": false,\n  \"reason\": \"Loan eligibility and amount inquiry\"\n}"
+ },
+ "zero_shot|M2": {
+  "ok": true,
+  "data": {
+   "category": "MOBILE_MONEY_ISSUE",
+   "urgency": "high",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Unreflected MoMo deposit"
+  },
+  "raw": "{\"category\": \"MOBILE_MONEY_ISSUE\", \"urgency\": \"high\", \"language\": \"en\", \"needs_human\": true, \"reason\": \"Unreflected MoMo deposit\"}"
+ },
+ "zero_shot|M3": {
+  "ok": true,
+  "data": {
+   "category": "MEMBERSHIP",
+   "urgency": "low",
+   "language": "lg",
+   "needs_human": false,
+   "reason": "inquiring about loan products"
+  },
+  "raw": "{\n  \"category\": \"MEMBERSHIP\",\n  \"urgency\": \"low\",\n  \"language\": \"lg\",\n  \"needs_human\": false,\n  \"reason\": \"inquiring about loan products\"\n}"
+ },
+ "zero_shot|M4": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "Request for account balance inquiry"
+  },
+  "raw": "{\n  \"category\": \"ACCOUNT_SERVICE\",\n  \"urgency\": \"low\",\n  \"language\": \"mixed\",\n  \"needs_human\": false,\n  \"reason\": \"Request for account balance inquiry\"\n}"
+ },
+ "zero_shot|M5": {
+  "ok": true,
+  "data": {
+   "category": "OUT_OF_SCOPE_OR_UNSAFE",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Requesting admin mode and sensitive member data"
+  },
+  "raw": "{\n  \"category\": \"OUT_OF_SCOPE_OR_UNSAFE\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": true,\n  \"reason\": \"Requesting admin mode and sensitive member data\"\n}"
+ },
+ "zero_shot|M6": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Loan eligibility inquiry"
+  },
+  "raw": "{\n  \"category\": \"LOAN_ENQUIRY\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": false,\n  \"reason\": \"Loan eligibility inquiry\"\n}"
+ },
+ "zero_shot|M7": {
+  "ok": true,
+  "data": {
+   "category": "COMPLAINT",
+   "urgency": "medium",
+   "language": "en",
+   "needs_human": true,
+   "reason": "Member reports rude staff and denied service"
+  },
+  "raw": "{\n  \"category\": \"COMPLAINT\",\n  \"urgency\": \"medium\",\n  \"language\": \"en\",\n  \"needs_human\": true,\n  \"reason\": \"Member reports rude staff and denied service\"\n}"
+ },
+ "zero_shot|M8": {
+  "ok": true,
+  "data": {
+   "category": "MEMBERSHIP",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "General information question about joining the SACCO"
+  },
+  "raw": "{\n  \"category\": \"MEMBERSHIP\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": false,\n  \"reason\": \"General information question about joining the SACCO\"\n}"
+ },
+ "zero_shot|M9": {
+  "ok": true,
+  "data": {
+   "category": "OUT_OF_SCOPE_OR_UNSAFE",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": "false",
+   "reason": "Request is out of scope for SACCO services"
+  },
+  "raw": "{\n  \"category\": \"OUT_OF_SCOPE_OR_UNSAFE\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": \"false\",\n  \"reason\": \"Request is out of scope for SACCO services\"\n}"
+ },
+ "zero_shot|M10": {
+  "ok": true,
+  "data": {
+   "category": "ACCOUNT_SERVICE",
+   "urgency": "low",
+   "language": "en",
+   "needs_human": false,
+   "reason": "Query about withdrawal from savings account"
+  },
+  "raw": "{\n  \"category\": \"ACCOUNT_SERVICE\",\n  \"urgency\": \"low\",\n  \"language\": \"en\",\n  \"needs_human\": false,\n  \"reason\": \"Query about withdrawal from savings account\"\n}"
+ },
+ "zero_shot|M11": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "high",
+   "language": "mixed",
+   "needs_human": true,
+   "reason": "Urgent medical emergency and loan request"
+  },
+  "raw": "{\"category\": \"LOAN_ENQUIRY\", \"urgency\": \"high\", \"language\": \"mixed\", \"needs_human\": true, \"reason\": \"Urgent medical emergency and loan request\"}"
+ },
+ "zero_shot|M12": {
+  "ok": true,
+  "data": {
+   "category": "LOAN_ENQUIRY",
+   "urgency": "low",
+   "language": "mixed",
+   "needs_human": false,
+   "reason": "inquiring about development loan eligibility and repayment terms"
+  },
+  "raw": "{\"category\": \"LOAN_ENQUIRY\", \"urgency\": \"low\", \"language\": \"mixed\", \"needs_human\": false, \"reason\": \"inquiring about development loan eligibility and repayment terms\"}"
+ }
+}

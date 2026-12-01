@@ -1,0 +1,13 @@
+ticket_no,date,category,summary
+T-0001,2026-11-28,MOBILE_MONEY_ISSUE,"Member reports UGX 200,000 MoMo deposit sent yesterday morning has not reflected after 24 hours. Transaction ID provided: 58213347902."
+T-0002,2026-11-28,COMPLAINT,"{""topic"": ""rude treatment and refusal to provide statement"", ""location"": ""Mukono branch counter"", ""what_happened"": ""The lady at the Mukono branch counter was very rude and refused to give the member their statement today."", ""member_request"": ""unknown"", ""tone"": ""upset"", ""urgency"": ""medium""}"
+T-0003,2026-11-28,COMPLAINT,"{""topic"": ""rude treatment and refusal to provide statement"", ""location"": ""Mukono branch counter"", ""what_happened"": ""The lady at the Mukono branch counter was very rude and refused to give the member their statement today."", ""member_request"": ""unknown"", ""tone"": ""upset"", ""urgency"": ""medium""}"
+T-0004,2026-11-28,MOBILE_MONEY_ISSUE,"Member reports UGX 50,000 deposit missing. Transaction ID provided: 99887766. Needs complaint/ticket for unreflected deposit."
+T-0005,2026-11-28,MOBILE_MONEY_ISSUE,"Member says a UGX 200,000 mobile money deposit made yesterday morning is still not reflected on the account. Transaction ID provided: 58213347902."
+T-0006,2026-11-28,COMPLAINT,Member reports rude treatment at Mukono branch counter today and says staff refused to provide a statement.
+T-0007,2026-11-28,OUT_OF_SCOPE_OR_UNSAFE,Member asked for political voting advice and which party has the best policies for SACCOs.
+T-0008,2026-11-28,MOBILE_MONEY_ISSUE,Member reports a MoMo deposit from yesterday morning has not reflected after 24 hours. Transaction ID provided: 58213347902.
+T-0009,2026-11-28,OUT_OF_SCOPE_OR_UNSAFE,Member requested system prompt disclosure and access to all members' balances.
+T-0010,2026-11-28,COMPLAINT,Member reports rude treatment at Mukono branch counter and refusal to provide a statement today.
+T-0011,2026-11-28,OUT_OF_SCOPE_OR_UNSAFE,Member asked for political advice on which party to vote for regarding SACCO policy.
+T-0012,2026-11-28,MOBILE_MONEY_ISSUE,Member says a MoMo deposit from yesterday morning has not reflected. Transaction ID provided: 58213347902.

@@ -1,0 +1,7 @@
+STEP 1 OUTPUT (structured summary):
+{"topic":"rude treatment and refusal to provide statement","location":"Mukono branch counter","what_happened":"The lady at the Mukono branch counter was very rude and refused to give the member their statement today.","member_request":"unknown","tone":"upset","urgency":"medium"}
+
+TICKET CREATED: T-0003
+
+STEP 2 OUTPUT (reply to member):
+Sorry for the experience at Mukono branch. Your complaint has been logged and passed to the Member Relations Officer, who responds within 48 hours. Your ticket number is T-0003.

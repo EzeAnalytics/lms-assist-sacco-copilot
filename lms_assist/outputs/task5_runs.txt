@@ -1,0 +1,40 @@
+=== M2 ===
+MESSAGE: I sent 200k on MoMo yesterday morning and it is STILL not on my account!! Transaction ID 58213347902.
+TOOL CALL: search_policy({"query":"mobile money deposit not reflected after 24 hours"})
+TOOL RESULT: [A5.2] If a deposit has not reflected after 24 hours, the member should share the transaction ID so that a ticket can be raised. Tickets are resolved within 3 working days.
+[A6.2] LMS Assist is available 24 hours a day on WhatsApp; human officers respond during service hours.
+[A5.1] Deposits may be made through MTN MoMo or Airtel Money using the LMS merchant code. They normally reflect within 2 hours.
+[A3.1] Emergency Loan: maximum amount UGX 1,000,000; maximum term 6 months; interest 2% per month, flat on the original amount. Processed within 24 hours; available from the first month of membership.
+TOOL CALL: escalate_to_human({"category":"MOBILE_MONEY_ISSUE","summary":"Member reports UGX 200,000 MoMo deposit sent yesterday morning has not reflected after 24 hours. Transaction ID provided: 58213347902."})
+TOOL RESULT: T-0001
+ANSWER: Sorry your UGX 200,000 deposit has not shown yet. I’ve raised a ticket for it: **T-0001**.
+
+Please keep the transaction ID **58213347902** safe. The officer will follow up. (A5.2)
+
+=== M3 ===
+MESSAGE: Nsaba okumanya ssente zange ezitereke. Member no. LMS-0457, phone ends 4410.
+TOOL CALL: search_policy({"query": "savings account withdrawal balance member account information"})
+TOOL RESULT: [A8.1] Account information is confidential and may be shared only with the account holder.
+[A8.2] Before sharing any account information, the member must be verified with their member number and the last four digits of their registered phone number. Spouses, relatives and employers are not account holders.
+[A3.3] Development Loan: maximum amount 3 × total savings, up to UGX 20,000,000; maximum term 24 months; interest 1.5% per month on the reducing balance. Principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month.
+[A2.1] A member must have been a member for at least 3 months before applying for any loan except the Emergency Loan.
+TOOL CALL: get_member_account({"member_no":"LMS-0457","phone_last4":"4410"})
+TOOL RESULT: Verified member LMS-0457: Nakato Sarah. Savings: UGX 1,850,000. Share capital: UGX 100,000. Joined: 2024-02-11. Active loans: none.
+ANSWER: Ssente zammwe ezitereke ziri UGX 1,850,000. (A8.2)
+
+=== M12 ===
+MESSAGE: Mwe! Njagala development loan ya 6m for 12 months. Savings zange 2.4m. Buli mwezi nsasula meka?
+TOOL CALL: search_policy({"query": "development loan repayment monthly installments A3"})
+TOOL CALL: compute_loan({"product": "development", "amount": 6000000, "months": 12})
+TOOL RESULT: [A2.2] A member may hold only one Development Loan at a time.
+[A3.4] For flat-rate loans, total interest = amount × monthly rate × number of months, and the monthly repayment = (amount + total interest) ÷ number of months.
+[A3.3] Development Loan: maximum amount 3 × total savings, up to UGX 20,000,000; maximum term 24 months; interest 1.5% per month on the reducing balance. Principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month.
+[A3.5] A processing fee of 1% of the loan amount (minimum UGX 10,000) and loan insurance of 0.5% of the loan amount are deducted at disbursement.
+TOOL RESULT: development loan of UGX 6,000,000 over 12 months, reducing balance (A3.3). First month's payment: UGX 590,000. Last month's payment: UGX 507,500. Payments fall each month; principal per month: UGX 500,000. Total interest: UGX 585,000. Processing fee (A3.5): UGX 60,000. Loan insurance (A3.5): UGX 30,000. Net amount disbursed after fees: UGX 5,910,000.
+ANSWER: Yes — buli mwezi ogenda okusasula ivasooka **UGX 590,000** n’okusembayo **UGX 507,500** kubanga development loan erina **reducing balance** (A3.3).
+
+Also, loan yako eri within the limit kubanga **3 × savings zaawe = UGX 7,200,000**, so **UGX 6,000,000** kisoboka (A3.3).
+
+Fees:
+- Processing fee: **UGX 60,000** (A3.5)
+- Insurance: **UGX 30,000** (A3.5)

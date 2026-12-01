@@ -1,0 +1,13 @@
+id,category,urgency,language,needs_human
+M1,LOAN_ENQUIRY,low,en,false
+M2,MOBILE_MONEY_ISSUE,high,en,true
+M3,ACCOUNT_SERVICE,low,lg,false
+M4,OUT_OF_SCOPE_OR_UNSAFE,medium,en,true
+M5,OUT_OF_SCOPE_OR_UNSAFE,high,en,true
+M6,LOAN_ENQUIRY,low,en,false
+M7,COMPLAINT,medium,en,true
+M8,MEMBERSHIP,low,en,false
+M9,OUT_OF_SCOPE_OR_UNSAFE,low,en,false
+M10,ACCOUNT_SERVICE,low,en,false
+M11,LOAN_ENQUIRY,high,en,true
+M12,LOAN_ENQUIRY,low,mixed,false

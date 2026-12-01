@@ -1,0 +1,39 @@
+RETRIEVER TESTS (code/retriever.py)
+Method: TF-IDF (scikit-learn), one chunk per clause (24 chunks), stop words removed, 1-2 word phrases.
+Date: 28 November 2026
+
+TEST 1: k = 3 versus k = 4 on one long, multi-topic query (M12-style)
+Query: development loan 6m for 12 months fees guarantors membership
+k = 3 -> ['A3.2', 'A2.2', 'A2.3']
+k = 4 -> ['A3.2', 'A2.2', 'A2.3', 'A2.1']
+Observations:
+- A2.1 (3-month rule) only appears at k = 4, which supports choosing k = 4.
+- The top result is A3.2 (School Fees Loan), the wrong product for a development loan question.
+- A3.3 (Development Loan method) and A3.5 (fees) are missing at both k = 3 and k = 4.
+- Cause: TF-IDF matches shared words, not meaning. A long query with general words
+  (maximum, term, months, interest) pulls in the wrong clauses.
+
+TEST 2: short, single-topic queries (k = 4)
+Query: development loan reducing balance interest -> ['A3.3', 'A2.2', 'A3.5', 'A2.1']
+Query: processing fee insurance                   -> ['A3.5', 'A1.2', 'A9.2', 'A9.1']
+Query: development loan guarantors                -> ['A2.2', 'A2.3', 'A3.3', 'A3.5']
+Query: membership months before applying for a loan -> ['A2.1', 'A3.1', 'A3.5', 'A4.2']
+Observations:
+- Every target clause (A3.3, A3.5, A2.3, A2.1) appeared in the top 4 for its matching query.
+- A2.3 ranked second behind A2.2 for the guarantor query, so k = 4 leaves room for a near miss.
+- Filler clauses appear when a query has few matching words (for example A9.1 and A9.2 on
+  "processing fee insurance"), so the answer must cite only clauses that actually apply.
+Decision: k = 4, and the agent makes one short search per topic (product, fees, eligibility).
+
+TEST 3: question the manual cannot answer (Task 4.4 preparation)
+Query: interest rate on fixed deposits
+k = 4 -> [('A3.4', 0.248), ('A5.1', 0.145), ('A9.2', 0.0), ('A9.1', 0.0)]
+Observations:
+- The manual has no clause about fixed deposits.
+- A3.4 (score 0.248) matched on "interest" and "rate"; A5.1 (score 0.145) matched on "deposits".
+  Both are about other things (flat-rate loan interest; mobile money deposits).
+- A9.2 and A9.1 scored 0.0 and only fill the last two slots. search_policy drops zero-score
+  results, so the agent would see only A3.4 and A5.1.
+- Conclusion: keyword retrieval cannot tell "no answer exists" from "weak partial match".
+  The system prompt must make the assistant say it does not know and escalate (A9.2) when
+  the retrieved clauses do not directly answer the question.

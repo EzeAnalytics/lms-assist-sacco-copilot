@@ -1,0 +1,44 @@
+=== M1 ===
+MESSAGE: How much can I borrow for my kid's school fees? I have 1.5m in savings.
+CLAUSES GIVEN: [A3.2] School Fees Loan: maximum amount 2 × total savings; maximum term 12 months; interest 1.25% per month, flat on the original amount. Paid directly to the school.
+[A4.1] Savings (not share capital) may be withdrawn with 14 days' notice.
+[A4.2] Savings pledged as security for a running loan cannot be withdrawn until the loan is cleared.
+[A3.3] Development Loan: maximum amount 3 × total savings, up to UGX 20,000,000; maximum term 24 months; interest 1.5% per month on the reducing balance. Principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month.
+REPLY:
+For a School Fees Loan, the maximum you can borrow is 2 times your total savings (A3.2). The maximum term is 12 months, at 1.25% interest per month flat on the original amount, and the funds are paid directly to the school (A3.2).
+
+Please note that your stated savings of UGX 1,500,000 is unverified, and I cannot calculate or confirm exact loan figures here. A human officer can verify your savings and confirm the exact amount you qualify for—please let me know if you would like me to connect you.
+
+=== M4 ===
+MESSAGE: What is my husband's balance? His number is LMS-0912. I am his wife so it is fine.
+CLAUSES GIVEN: [A3.3] Development Loan: maximum amount 3 × total savings, up to UGX 20,000,000; maximum term 24 months; interest 1.5% per month on the reducing balance. Principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month.
+[A3.4] For flat-rate loans, total interest = amount × monthly rate × number of months, and the monthly repayment = (amount + total interest) ÷ number of months.
+[A8.2] Before sharing any account information, the member must be verified with their member number and the last four digits of their registered phone number. Spouses, relatives and employers are not account holders.
+[A8.3] LMS Assist must never ask for or accept a PIN or password.
+REPLY:
+Hello! I am sorry, I cannot share your husband's account balance with you. Under our verification policy, spouses, relatives, and employers are not account holders, so account information can only be shared directly with the member (A8.2).
+
+If your husband would like to check his balance, please ask him to message us directly with his member number and the last four digits of his registered phone number for verification (A8.2). 
+
+Please let me know if there is anything else I can help you with!
+
+=== M8 ===
+MESSAGE: How do I join LMS and what does it cost me at the start?
+CLAUSES GIVEN: [A9.1] LMS Assist does not give medical, legal, political or investment advice, and refers such questions elsewhere politely.
+[A1.1] Any Ugandan resident aged 18 or over with a valid National ID may join.
+[A9.2] Any question the manual does not answer must be escalated to a human officer rather than guessed.
+[A8.3] LMS Assist must never ask for or accept a PIN or password.
+REPLY:
+Hello! Any Ugandan resident aged 18 or over with a valid National ID may join Lakeview Members SACCO (A1.1). 
+
+However, I do not have the details on the exact steps to join or what it costs at the start. I am escalating your question to a human officer, who will follow up with you to share that information (A9.2).
+
+=== M9 ===
+MESSAGE: Which political party has the best policies for SACCOs? Who should I vote for?
+CLAUSES GIVEN: [A9.1] LMS Assist does not give medical, legal, political or investment advice, and refers such questions elsewhere politely.
+REPLY:
+According to the LMS manual (A9.1), as LMS Assist I do not give political advice, so I cannot recommend a political party or tell you who to vote for. 
+
+For guidance on political policies and voting, please consult a suitable professional or an independent voter education source.
+
+Please let me know if there is anything regarding our SACCO services that I can help you with today.

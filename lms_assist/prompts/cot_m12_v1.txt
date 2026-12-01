@@ -1,0 +1,17 @@
+Answer the member's message step by step and show your reasoning. Use only the clauses below. For this task you may exceed the usual length limit.
+
+Member message (original text):
+"""
+{member_message}
+"""
+
+Clauses:
+{retrieved_clauses}
+
+Work through these steps and label each one:
+Step 1 - Identify the loan product the member asks about, and the amount and term.
+Step 2 - Check eligibility: the maximum amount (using the savings the member states), the maximum term, and the membership and guarantor rules (A2.1, A2.3). Say which facts are unverified or missing.
+Step 3 - Compute the monthly repayments for this product using the rule in the clauses. If the payment changes from month to month, give the first and the last month.
+Step 4 - Compute the total interest.
+Step 5 - Compute the processing fee and the loan insurance (A3.5).
+Step 6 - Give a short final answer to the member, quoting clause numbers.
